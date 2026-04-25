@@ -18,7 +18,7 @@ azure-keyvault-secrets>=4.7.0
 openai>=1.30.0
 
 # Data Processing
-pandas>=2.0.0
+pandas>=3.0.2
 numpy>=1.24.0
 
 # Image Processing
